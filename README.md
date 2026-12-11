@@ -175,9 +175,9 @@ Own multi-platform shell for the Lampa player — SwiftUI + WKWebView, one codeb
 <!-- popular-repos:start -->
 | Repo | ⭐ | ⑂ | clones/14d | about |
 |---|---|---|---|---|
-| [v8dock](https://github.com/0x3654/v8dock) | 7 | 1 | 8 | 1C:Enterprise dev stack in Docker on Apple Silicon: PostgreSQL (1C bui |
+| [v8dock](https://github.com/0x3654/v8dock) | 7 | 1 | 9 | 1C:Enterprise dev stack in Docker on Apple Silicon: PostgreSQL (1C bui |
 | [lampa-plugins](https://github.com/0x3654/lampa-plugins) | 1 | 0 | 17 | Plugins for the Lampa media app — top, transmission-send, t.js — plus  |
-| [gisp](https://github.com/0x3654/gisp) | 1 | 0 | 12 | Поиск по реестру российской промышленной продукции Минпромторга в форм |
+| [gisp](https://github.com/0x3654/gisp) | 1 | 0 | 9 | Поиск по реестру российской промышленной продукции Минпромторга в форм |
 | [chargesense](https://github.com/0x3654/chargesense) | 1 | 0 | 3 | DualSense battery in the macOS menu bar — and the controller itself be |
 | [TitanElite2RUkeyboard](https://github.com/0x3654/TitanElite2RUkeyboard) | 0 | 2 | 5 | Standard ЙЦУКЕН on the Unihertz Titan 2 Elite physical keyboard — by p |
 <!-- popular-repos:end -->
@@ -424,9 +424,9 @@ TUI-консоль администрирования кластеров 1С в 
 <!-- popular-repos:start -->
 | Repo | ⭐ | ⑂ | clones/14d | about |
 |---|---|---|---|---|
-| [v8dock](https://github.com/0x3654/v8dock) | 7 | 1 | 8 | 1C:Enterprise dev stack in Docker on Apple Silicon: PostgreSQL (1C bui |
+| [v8dock](https://github.com/0x3654/v8dock) | 7 | 1 | 9 | 1C:Enterprise dev stack in Docker on Apple Silicon: PostgreSQL (1C bui |
 | [lampa-plugins](https://github.com/0x3654/lampa-plugins) | 1 | 0 | 17 | Plugins for the Lampa media app — top, transmission-send, t.js — plus  |
-| [gisp](https://github.com/0x3654/gisp) | 1 | 0 | 12 | Поиск по реестру российской промышленной продукции Минпромторга в форм |
+| [gisp](https://github.com/0x3654/gisp) | 1 | 0 | 9 | Поиск по реестру российской промышленной продукции Минпромторга в форм |
 | [chargesense](https://github.com/0x3654/chargesense) | 1 | 0 | 3 | DualSense battery in the macOS menu bar — and the controller itself be |
 | [TitanElite2RUkeyboard](https://github.com/0x3654/TitanElite2RUkeyboard) | 0 | 2 | 5 | Standard ЙЦУКЕН on the Unihertz Titan 2 Elite physical keyboard — by p |
 <!-- popular-repos:end -->
