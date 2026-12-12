@@ -45,6 +45,12 @@ Dropped an AirPod in coffee once. ☕🎧
 ## Current Projects
 
 <!-- projects:start -->
+### 🚦 [zai-cursor-limit](https://github.com/0x3654/zai-cursor-limit) — v1.0.2
+Cursor/VSCode extension — Z.ai GLM Coding Plan quota traffic light.
+- status bar `[:] NN%` for the bigger of the two windows (5h / weekly)
+- green → yellow → red thresholds, optional title bar tint
+- one-click install from GitHub Releases (CI-built vsix)
+
 ### 🖥️ [ansible](https://github.com/0x3654/ansible)
 Everything as code: 4 VPS + homelab (26 TB, ~20 containers) + 2 Macs + router.
 - Semaphore CI + GitHub Actions: push → auto-deploy by role
@@ -117,12 +123,6 @@ DualSense battery in the macOS menu bar — and the controller itself becomes th
 - lightbar color zones, breathing while charging, 5 player-LEDs as a charge gauge
 - RU/EN localization, launch at login, demo mode with rumble; MIT, DMG release via CI
 
-### 🚦 [zai-cursor-limit](https://github.com/0x3654/zai-cursor-limit) — v1.0.2
-Cursor/VSCode extension — Z.ai GLM Coding Plan quota traffic light.
-- status bar `[:] NN%` for the bigger of the two windows (5h / weekly)
-- green → yellow → red thresholds, optional title bar tint
-- one-click install from GitHub Releases (CI-built vsix)
-
 ### 🔍 [GISP](https://github.com/0x3654/gisp)
 Chat-style search over the Russian Ministry of Industry product register.
 - hybrid search: strict filters + semantic mode (RAG, embeddings)
@@ -159,9 +159,9 @@ Own multi-platform shell for the Lampa player — SwiftUI + WKWebView, one codeb
 ## Latest Releases
 
 <!-- latest-releases:start -->
+- [**zai-cursor-limit** v1.1.0](https://github.com/0x3654/zai-cursor-limit/releases/tag/v1.1.0) — 2026-12-12
 - [**lazy1c** v0.0.3](https://github.com/0x3654/lazy1c/releases/tag/v0.0.3) — 2026-10-07
 - [**chargesense** v1.0.2](https://github.com/0x3654/chargesense/releases/tag/v1.0.2) — 2026-09-22
-- [**zai-cursor-limit** v1.0.2](https://github.com/0x3654/zai-cursor-limit/releases/tag/v1.0.2) — 2026-09-16
 - [**better-osd** v3.7.0](https://github.com/0x3654/better-osd/releases/tag/v3.7.0) — 2026-09-14
 - [**Nightfall** v1](https://github.com/0x3654/Nightfall/releases/tag/v1) — 2026-09-14
 <!-- latest-releases:end -->
@@ -176,10 +176,10 @@ Own multi-platform shell for the Lampa player — SwiftUI + WKWebView, one codeb
 | Repo | ⭐ | ⑂ | clones/14d | about |
 |---|---|---|---|---|
 | [v8dock](https://github.com/0x3654/v8dock) | 7 | 1 | 9 | 1C:Enterprise dev stack in Docker on Apple Silicon: PostgreSQL (1C bui |
-| [lampa-plugins](https://github.com/0x3654/lampa-plugins) | 1 | 0 | 17 | Plugins for the Lampa media app — top, transmission-send, t.js — plus  |
-| [gisp](https://github.com/0x3654/gisp) | 1 | 0 | 9 | Поиск по реестру российской промышленной продукции Минпромторга в форм |
+| [lampa-plugins](https://github.com/0x3654/lampa-plugins) | 1 | 0 | 18 | Plugins for the Lampa media app — top, transmission-send, t.js — plus  |
+| [gisp](https://github.com/0x3654/gisp) | 1 | 0 | 11 | Поиск по реестру российской промышленной продукции Минпромторга в форм |
 | [chargesense](https://github.com/0x3654/chargesense) | 1 | 0 | 3 | DualSense battery in the macOS menu bar — and the controller itself be |
-| [TitanElite2RUkeyboard](https://github.com/0x3654/TitanElite2RUkeyboard) | 0 | 2 | 5 | Standard ЙЦУКЕН on the Unihertz Titan 2 Elite physical keyboard — by p |
+| [TitanElite2RUkeyboard](https://github.com/0x3654/TitanElite2RUkeyboard) | 0 | 2 | 2 | Standard ЙЦУКЕН on the Unihertz Titan 2 Elite physical keyboard — by p |
 <!-- popular-repos:end -->
 
 *auto-ranked daily: stars → forks → unique clones (14d)*
@@ -317,6 +317,12 @@ Reverse engineering for fun: undocumented 1C cluster protocols (RAS/MMC), Huawei
 ## Текущие проекты
 
 <!-- projects:start -->
+### 🚦 [zai-cursor-limit](https://github.com/0x3654/zai-cursor-limit) — v1.0.2
+Расширение Cursor/VSCode — светофор квот Z.ai GLM Coding Plan.
+- статус-бар `[:] NN%` — большее из двух окон (5ч / неделя)
+- пороги зелёный → жёлтый → красный, опциональная подкраска тайтл-бара
+- установка в один клик из GitHub Releases (CI-сборка vsix)
+
 ### 🖥️ [ansible](https://github.com/0x3654/ansible)
 Всё как код: 4 VPS + homelab (26 ТБ, ~20 контейнеров) + 2 мака + роутер.
 - Semaphore CI + GitHub Actions: пуш → авто-деплой по ролям
@@ -389,12 +395,6 @@ TUI-консоль администрирования кластеров 1С в 
 - цветовые зоны подсветки, «дыхание» на зарядке, 5 player-LED как шкала заряда
 - RU/EN-локализация, автозапуск, демо-режим с вибрацией; MIT, DMG-релиз через CI
 
-### 🚦 [zai-cursor-limit](https://github.com/0x3654/zai-cursor-limit) — v1.0.2
-Расширение Cursor/VSCode — светофор квот Z.ai GLM Coding Plan.
-- статус-бар `[:] NN%` — большее из двух окон (5ч / неделя)
-- пороги зелёный → жёлтый → красный, опциональная подкраска тайтл-бара
-- установка в один клик из GitHub Releases (CI-сборка vsix)
-
 ### 🔍 [GISP](https://github.com/0x3654/gisp)
 Чат-поиск по реестру промышленной продукции Минпромторга.
 - гибридный поиск: строгие фильтры + семантический режим (RAG, эмбеддинги)
@@ -408,9 +408,9 @@ TUI-консоль администрирования кластеров 1С в 
 ## Последние релизы
 
 <!-- latest-releases:start -->
+- [**zai-cursor-limit** v1.1.0](https://github.com/0x3654/zai-cursor-limit/releases/tag/v1.1.0) — 2026-12-12
 - [**lazy1c** v0.0.3](https://github.com/0x3654/lazy1c/releases/tag/v0.0.3) — 2026-10-07
 - [**chargesense** v1.0.2](https://github.com/0x3654/chargesense/releases/tag/v1.0.2) — 2026-09-22
-- [**zai-cursor-limit** v1.0.2](https://github.com/0x3654/zai-cursor-limit/releases/tag/v1.0.2) — 2026-09-16
 - [**better-osd** v3.7.0](https://github.com/0x3654/better-osd/releases/tag/v3.7.0) — 2026-09-14
 - [**Nightfall** v1](https://github.com/0x3654/Nightfall/releases/tag/v1) — 2026-09-14
 <!-- latest-releases:end -->
@@ -425,10 +425,10 @@ TUI-консоль администрирования кластеров 1С в 
 | Repo | ⭐ | ⑂ | clones/14d | about |
 |---|---|---|---|---|
 | [v8dock](https://github.com/0x3654/v8dock) | 7 | 1 | 9 | 1C:Enterprise dev stack in Docker on Apple Silicon: PostgreSQL (1C bui |
-| [lampa-plugins](https://github.com/0x3654/lampa-plugins) | 1 | 0 | 17 | Plugins for the Lampa media app — top, transmission-send, t.js — plus  |
-| [gisp](https://github.com/0x3654/gisp) | 1 | 0 | 9 | Поиск по реестру российской промышленной продукции Минпромторга в форм |
+| [lampa-plugins](https://github.com/0x3654/lampa-plugins) | 1 | 0 | 18 | Plugins for the Lampa media app — top, transmission-send, t.js — plus  |
+| [gisp](https://github.com/0x3654/gisp) | 1 | 0 | 11 | Поиск по реестру российской промышленной продукции Минпромторга в форм |
 | [chargesense](https://github.com/0x3654/chargesense) | 1 | 0 | 3 | DualSense battery in the macOS menu bar — and the controller itself be |
-| [TitanElite2RUkeyboard](https://github.com/0x3654/TitanElite2RUkeyboard) | 0 | 2 | 5 | Standard ЙЦУКЕН on the Unihertz Titan 2 Elite physical keyboard — by p |
+| [TitanElite2RUkeyboard](https://github.com/0x3654/TitanElite2RUkeyboard) | 0 | 2 | 2 | Standard ЙЦУКЕН on the Unihertz Titan 2 Elite physical keyboard — by p |
 <!-- popular-repos:end -->
 
 *авто-ранжирование раз в сутки: звёзды → форки → уникальные клоны (14 дней)*
