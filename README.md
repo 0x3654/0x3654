@@ -45,17 +45,17 @@ Dropped an AirPod in coffee once. ☕🎧
 ## Current Projects
 
 <!-- projects:start -->
-### 🚦 [zai-cursor-limit](https://github.com/0x3654/zai-cursor-limit) — v1.0.2
-Cursor/VSCode extension — Z.ai GLM Coding Plan quota traffic light.
-- status bar `[:] NN%` for the bigger of the two windows (5h / weekly)
-- green → yellow → red thresholds, optional title bar tint
-- one-click install from GitHub Releases (CI-built vsix)
-
 ### 🖥️ [ansible](https://github.com/0x3654/ansible)
 Everything as code: 4 VPS + homelab (26 TB, ~20 containers) + 2 Macs + router.
 - Semaphore CI + GitHub Actions: push → auto-deploy by role
 - nightly Mac-to-Mac rsync sync with disk guards and Telegram reports
 - VPN stack (Xray/Reality, AmneziaWG), frp tunnel through CGNAT, Beszel + Watchtower
+
+### 🚦 [zai-cursor-limit](https://github.com/0x3654/zai-cursor-limit) — v1.0.2
+Cursor/VSCode extension — Z.ai GLM Coding Plan quota traffic light.
+- status bar `[:] NN%` for the bigger of the two windows (5h / weekly)
+- green → yellow → red thresholds, optional title bar tint
+- one-click install from GitHub Releases (CI-built vsix)
 
 ### 📱 [untilwall](https://github.com/0x3654/untilwall)
 Auto-updating calendar lock screen wallpaper for phones and tablets.
@@ -159,7 +159,7 @@ Own multi-platform shell for the Lampa player — SwiftUI + WKWebView, one codeb
 ## Latest Releases
 
 <!-- latest-releases:start -->
-- [**zai-cursor-limit** v1.1.0](https://github.com/0x3654/zai-cursor-limit/releases/tag/v1.1.0) — 2026-12-12
+- [**zai-cursor-limit** v1.1.1](https://github.com/0x3654/zai-cursor-limit/releases/tag/v1.1.1) — 2026-12-12
 - [**lazy1c** v0.0.3](https://github.com/0x3654/lazy1c/releases/tag/v0.0.3) — 2026-10-07
 - [**chargesense** v1.0.2](https://github.com/0x3654/chargesense/releases/tag/v1.0.2) — 2026-09-22
 - [**better-osd** v3.7.0](https://github.com/0x3654/better-osd/releases/tag/v3.7.0) — 2026-09-14
@@ -317,17 +317,17 @@ Reverse engineering for fun: undocumented 1C cluster protocols (RAS/MMC), Huawei
 ## Текущие проекты
 
 <!-- projects:start -->
-### 🚦 [zai-cursor-limit](https://github.com/0x3654/zai-cursor-limit) — v1.0.2
-Расширение Cursor/VSCode — светофор квот Z.ai GLM Coding Plan.
-- статус-бар `[:] NN%` — большее из двух окон (5ч / неделя)
-- пороги зелёный → жёлтый → красный, опциональная подкраска тайтл-бара
-- установка в один клик из GitHub Releases (CI-сборка vsix)
-
 ### 🖥️ [ansible](https://github.com/0x3654/ansible)
 Всё как код: 4 VPS + homelab (26 ТБ, ~20 контейнеров) + 2 мака + роутер.
 - Semaphore CI + GitHub Actions: пуш → авто-деплой по ролям
 - ночной rsync-синк маков с гвардиями диска и Telegram-отчётами
 - VPN-стек (Xray/Reality, AmneziaWG), frp-туннель через CGNAT, Beszel + Watchtower
+
+### 🚦 [zai-cursor-limit](https://github.com/0x3654/zai-cursor-limit) — v1.0.2
+Расширение Cursor/VSCode — светофор квот Z.ai GLM Coding Plan.
+- статус-бар `[:] NN%` — большее из двух окон (5ч / неделя)
+- пороги зелёный → жёлтый → красный, опциональная подкраска тайтл-бара
+- установка в один клик из GitHub Releases (CI-сборка vsix)
 
 ### 📱 [untilwall](https://github.com/0x3654/untilwall)
 Автообновляемые обои-календарь для локскрина телефонов и планшетов.
@@ -408,7 +408,7 @@ TUI-консоль администрирования кластеров 1С в 
 ## Последние релизы
 
 <!-- latest-releases:start -->
-- [**zai-cursor-limit** v1.1.0](https://github.com/0x3654/zai-cursor-limit/releases/tag/v1.1.0) — 2026-12-12
+- [**zai-cursor-limit** v1.1.1](https://github.com/0x3654/zai-cursor-limit/releases/tag/v1.1.1) — 2026-12-12
 - [**lazy1c** v0.0.3](https://github.com/0x3654/lazy1c/releases/tag/v0.0.3) — 2026-10-07
 - [**chargesense** v1.0.2](https://github.com/0x3654/chargesense/releases/tag/v1.0.2) — 2026-09-22
 - [**better-osd** v3.7.0](https://github.com/0x3654/better-osd/releases/tag/v3.7.0) — 2026-09-14
