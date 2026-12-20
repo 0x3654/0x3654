@@ -45,6 +45,12 @@ Dropped an AirPod in coffee once. ☕🎧
 ## Current Projects
 
 <!-- projects:start -->
+### 🖥️ [ansible](https://github.com/0x3654/ansible)
+Everything as code: 4 VPS + homelab (26 TB, ~20 containers) + 2 Macs + router.
+- Semaphore CI + GitHub Actions: push → auto-deploy by role
+- nightly Mac-to-Mac rsync sync with disk guards and Telegram reports
+- VPN stack (Xray/Reality, AmneziaWG), frp tunnel through CGNAT, Beszel + Watchtower
+
 ### 🔍 [GISP](https://github.com/0x3654/gisp)
 Chat-style search over the Russian Ministry of Industry product register.
 - hybrid search: strict filters + semantic mode (RAG, embeddings)
@@ -58,12 +64,6 @@ Chat-style search over the Russian Ministry of Industry product register.
 - headless `fetch-release.py`: logs into releases.1c.ru, picks a mirror, verifies SHA-512 — dists without a single click
 - ships an AI skill (1c-ib): headless create/copy/dump/restore of infobases, live config import/export, sessions — the same commands from any agent's shell
 - community-license automation through the native platform API (a legal equivalent of a paid tool); base images on Docker Hub, `bootstrap.sh` one-liner
-
-### 🖥️ [ansible](https://github.com/0x3654/ansible)
-Everything as code: 4 VPS + homelab (26 TB, ~20 containers) + 2 Macs + router.
-- Semaphore CI + GitHub Actions: push → auto-deploy by role
-- nightly Mac-to-Mac rsync sync with disk guards and Telegram reports
-- VPN stack (Xray/Reality, AmneziaWG), frp tunnel through CGNAT, Beszel + Watchtower
 
 ### 🚦 [zai-cursor-limit](https://github.com/0x3654/zai-cursor-limit) — v1.0.2
 Cursor/VSCode extension — Z.ai GLM Coding Plan quota traffic light.
@@ -175,9 +175,9 @@ Own multi-platform shell for the Lampa player — SwiftUI + WKWebView, one codeb
 <!-- popular-repos:start -->
 | Repo | ⭐ | ⑂ | clones/14d | about |
 |---|---|---|---|---|
-| [v8dock](https://github.com/0x3654/v8dock) | 7 | 1 | 25 | 1C:Enterprise dev stack in Docker on Apple Silicon: PostgreSQL (1C bui |
-| [lampa-plugins](https://github.com/0x3654/lampa-plugins) | 1 | 0 | 14 | Plugins for the Lampa media app — top, transmission-send, t.js — plus  |
-| [gisp](https://github.com/0x3654/gisp) | 1 | 0 | 11 | Поиск по реестру российской промышленной продукции Минпромторга в форм |
+| [v8dock](https://github.com/0x3654/v8dock) | 7 | 1 | 24 | 1C:Enterprise dev stack in Docker on Apple Silicon: PostgreSQL (1C bui |
+| [gisp](https://github.com/0x3654/gisp) | 1 | 0 | 13 | Поиск по реестру российской промышленной продукции Минпромторга в форм |
+| [lampa-plugins](https://github.com/0x3654/lampa-plugins) | 1 | 0 | 13 | Plugins for the Lampa media app — top, transmission-send, t.js — plus  |
 | [chargesense](https://github.com/0x3654/chargesense) | 1 | 0 | 4 | DualSense battery in the macOS menu bar — and the controller itself be |
 | [TitanElite2RUkeyboard](https://github.com/0x3654/TitanElite2RUkeyboard) | 0 | 2 | 4 | Standard ЙЦУКЕН on the Unihertz Titan 2 Elite physical keyboard — by p |
 <!-- popular-repos:end -->
@@ -317,6 +317,12 @@ Reverse engineering for fun: undocumented 1C cluster protocols (RAS/MMC), Huawei
 ## Текущие проекты
 
 <!-- projects:start -->
+### 🖥️ [ansible](https://github.com/0x3654/ansible)
+Всё как код: 4 VPS + homelab (26 ТБ, ~20 контейнеров) + 2 мака + роутер.
+- Semaphore CI + GitHub Actions: пуш → авто-деплой по ролям
+- ночной rsync-синк маков с гвардиями диска и Telegram-отчётами
+- VPN-стек (Xray/Reality, AmneziaWG), frp-туннель через CGNAT, Beszel + Watchtower
+
 ### 🔍 [GISP](https://github.com/0x3654/gisp)
 Чат-поиск по реестру промышленной продукции Минпромторга.
 - гибридный поиск: строгие фильтры + семантический режим (RAG, эмбеддинги)
@@ -330,12 +336,6 @@ Reverse engineering for fun: undocumented 1C cluster protocols (RAS/MMC), Huawei
 - headless `fetch-release.py`: логин на releases.1c.ru, выбор зеркала, проверка SHA-512 — дистрибутивы без единого клика
 - в репо живёт AI-скилл (1c-ib): headless создание/копии/дампы/восстановление баз, живой конфиг, сеансы — одни команды из шелла любого агента
 - автоматизация комьюнити-лицензий через штатный API платформы (легальный аналог платной обработки); образы на Docker Hub, `bootstrap.sh` одной командой
-
-### 🖥️ [ansible](https://github.com/0x3654/ansible)
-Всё как код: 4 VPS + homelab (26 ТБ, ~20 контейнеров) + 2 мака + роутер.
-- Semaphore CI + GitHub Actions: пуш → авто-деплой по ролям
-- ночной rsync-синк маков с гвардиями диска и Telegram-отчётами
-- VPN-стек (Xray/Reality, AmneziaWG), frp-туннель через CGNAT, Beszel + Watchtower
 
 ### 🚦 [zai-cursor-limit](https://github.com/0x3654/zai-cursor-limit) — v1.0.2
 Расширение Cursor/VSCode — светофор квот Z.ai GLM Coding Plan.
@@ -424,9 +424,9 @@ TUI-консоль администрирования кластеров 1С в 
 <!-- popular-repos:start -->
 | Repo | ⭐ | ⑂ | clones/14d | about |
 |---|---|---|---|---|
-| [v8dock](https://github.com/0x3654/v8dock) | 7 | 1 | 25 | 1C:Enterprise dev stack in Docker on Apple Silicon: PostgreSQL (1C bui |
-| [lampa-plugins](https://github.com/0x3654/lampa-plugins) | 1 | 0 | 14 | Plugins for the Lampa media app — top, transmission-send, t.js — plus  |
-| [gisp](https://github.com/0x3654/gisp) | 1 | 0 | 11 | Поиск по реестру российской промышленной продукции Минпромторга в форм |
+| [v8dock](https://github.com/0x3654/v8dock) | 7 | 1 | 24 | 1C:Enterprise dev stack in Docker on Apple Silicon: PostgreSQL (1C bui |
+| [gisp](https://github.com/0x3654/gisp) | 1 | 0 | 13 | Поиск по реестру российской промышленной продукции Минпромторга в форм |
+| [lampa-plugins](https://github.com/0x3654/lampa-plugins) | 1 | 0 | 13 | Plugins for the Lampa media app — top, transmission-send, t.js — plus  |
 | [chargesense](https://github.com/0x3654/chargesense) | 1 | 0 | 4 | DualSense battery in the macOS menu bar — and the controller itself be |
 | [TitanElite2RUkeyboard](https://github.com/0x3654/TitanElite2RUkeyboard) | 0 | 2 | 4 | Standard ЙЦУКЕН on the Unihertz Titan 2 Elite physical keyboard — by p |
 <!-- popular-repos:end -->
