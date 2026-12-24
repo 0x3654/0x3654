@@ -176,9 +176,9 @@ Own multi-platform shell for the Lampa player — SwiftUI + WKWebView, one codeb
 | Repo | ⭐ | ⑂ | clones/14d | about |
 |---|---|---|---|---|
 | [v8dock](https://github.com/0x3654/v8dock) | 7 | 1 | 30 | 1C:Enterprise dev stack in Docker on Apple Silicon: PostgreSQL (1C bui |
-| [gisp](https://github.com/0x3654/gisp) | 1 | 0 | 41 | Поиск по реестру российской промышленной продукции Минпромторга в форм |
-| [lampa-plugins](https://github.com/0x3654/lampa-plugins) | 1 | 0 | 38 | Plugins for the Lampa media app — top, transmission-send, t.js — plus  |
-| [chargesense](https://github.com/0x3654/chargesense) | 1 | 0 | 4 | DualSense battery in the macOS menu bar — and the controller itself be |
+| [gisp](https://github.com/0x3654/gisp) | 1 | 0 | 42 | Поиск по реестру российской промышленной продукции Минпромторга в форм |
+| [lampa-plugins](https://github.com/0x3654/lampa-plugins) | 1 | 0 | 39 | Plugins for the Lampa media app — top, transmission-send, t.js — plus  |
+| [chargesense](https://github.com/0x3654/chargesense) | 1 | 0 | 5 | DualSense battery in the macOS menu bar — and the controller itself be |
 | [TitanElite2RUkeyboard](https://github.com/0x3654/TitanElite2RUkeyboard) | 0 | 2 | 7 | Standard ЙЦУКЕН on the Unihertz Titan 2 Elite physical keyboard — by p |
 <!-- popular-repos:end -->
 
@@ -425,9 +425,9 @@ TUI-консоль администрирования кластеров 1С в 
 | Repo | ⭐ | ⑂ | clones/14d | about |
 |---|---|---|---|---|
 | [v8dock](https://github.com/0x3654/v8dock) | 7 | 1 | 30 | 1C:Enterprise dev stack in Docker on Apple Silicon: PostgreSQL (1C bui |
-| [gisp](https://github.com/0x3654/gisp) | 1 | 0 | 41 | Поиск по реестру российской промышленной продукции Минпромторга в форм |
-| [lampa-plugins](https://github.com/0x3654/lampa-plugins) | 1 | 0 | 38 | Plugins for the Lampa media app — top, transmission-send, t.js — plus  |
-| [chargesense](https://github.com/0x3654/chargesense) | 1 | 0 | 4 | DualSense battery in the macOS menu bar — and the controller itself be |
+| [gisp](https://github.com/0x3654/gisp) | 1 | 0 | 42 | Поиск по реестру российской промышленной продукции Минпромторга в форм |
+| [lampa-plugins](https://github.com/0x3654/lampa-plugins) | 1 | 0 | 39 | Plugins for the Lampa media app — top, transmission-send, t.js — plus  |
+| [chargesense](https://github.com/0x3654/chargesense) | 1 | 0 | 5 | DualSense battery in the macOS menu bar — and the controller itself be |
 | [TitanElite2RUkeyboard](https://github.com/0x3654/TitanElite2RUkeyboard) | 0 | 2 | 7 | Standard ЙЦУКЕН on the Unihertz Titan 2 Elite physical keyboard — by p |
 <!-- popular-repos:end -->
 
